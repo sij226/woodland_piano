@@ -1,0 +1,6 @@
+{
+  "name": "Woodland Keys",
+  "description": "Ad-free cozy storybook piano learning PWA for kids with a two-octave keyboard, note games, scales, triads, and guided songs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

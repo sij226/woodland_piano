@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #FAF4EC;
+    color: #30336B;
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Flat tactile piano key surface & crisp states */
+.piano-bed {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.white-key-surface {
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 0 #DCE3EA;
+}
+
+.white-key-surface.is-pressed {
+  background-color: #EEF4F8;
+  box-shadow: 0 1px 0 #C6D1DC;
+  transform: translateY(3px);
+}
+
+.white-key-surface.is-target {
+  background-color: #FFBE76;
+  box-shadow: 0 4px 0 #E09B4F;
+}
+
+.white-key-surface.is-theory {
+  background-color: #E3F3DC;
+  box-shadow: 0 4px 0 #6AB04C;
+}
+
+.white-key-surface.is-wrong {
+  background-color: #FFD6D6;
+  box-shadow: 0 4px 0 #FF7979;
+}
+
+.black-key-surface {
+  background-color: #30336B;
+  box-shadow: 0 4px 0 #1C1E42;
+}
+
+.black-key-surface.is-pressed {
+  background-color: #242654;
+  box-shadow: 0 1px 0 #141634;
+  transform: translateY(3px);
+}
+
+.black-key-surface.is-target {
+  background-color: #F9CA24;
+  box-shadow: 0 4px 0 #C89E0E;
+}
+
+.black-key-surface.is-theory {
+  background-color: #6AB04C;
+  box-shadow: 0 4px 0 #4B8533;
+}
+
+.black-key-surface.is-wrong {
+  background-color: #FF7979;
+  box-shadow: 0 4px 0 #D95555;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
